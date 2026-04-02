@@ -1,0 +1,472 @@
+/* ==================================================================
+   German Localizations - Admin Styles
+   ================================================================== */
+
+/* ------------------------------------------------------------------
+ * Settings pill navigation
+ * ----------------------------------------------------------------*/
+.grloc-settings-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin: 10px 0;
+}
+
+.grloc-settings-pills li a.current {
+    font-weight: 600;
+    color: var(--wp-admin-theme-color, #2271b1);
+}
+
+/* ------------------------------------------------------------------
+ * Dashboard card grid
+ * ----------------------------------------------------------------*/
+.grloc-dashboard-wrap {
+    margin-top: 10px;
+}
+
+.grloc-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.grloc-dashboard-card {
+    display: block;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    text-decoration: none;
+    color: #1d2327;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    cursor: pointer;
+}
+
+.grloc-dashboard-card:hover {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+    box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #2271b1);
+    color: #1d2327;
+}
+
+.grloc-dashboard-card h3 {
+    margin: 8px 0 4px;
+    font-size: 14px;
+}
+
+.grloc-dashboard-card p {
+    margin: 0;
+    color: #646970;
+    font-size: 13px;
+}
+
+.grloc-card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.grloc-status-ok .grloc-card-icon {
+    background: #d4edda;
+    color: #155724;
+}
+
+.grloc-status-warning .grloc-card-icon {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.grloc-status-error .grloc-card-icon {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* ------------------------------------------------------------------
+ * Accordion (product editor)
+ * ----------------------------------------------------------------*/
+.grloc-accordions {
+    padding: 12px;
+}
+
+.grloc-accordion {
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    background: #fff;
+}
+
+.grloc-accordion-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    background: #f6f7f7;
+    border-bottom: 1px solid transparent;
+}
+
+.grloc-accordion-toggle:hover {
+    background: #f0f0f1;
+}
+
+.grloc-accordion.open .grloc-accordion-toggle {
+    border-bottom-color: #c3c4c7;
+}
+
+.grloc-accordion-arrow {
+    transition: transform 0.2s;
+}
+
+.grloc-accordion.open .grloc-accordion-arrow {
+    transform: rotate(180deg);
+}
+
+.grloc-accordion-content {
+    display: none;
+    padding: 12px 14px;
+}
+
+.grloc-accordion.open .grloc-accordion-content {
+    display: block;
+}
+
+/* ------------------------------------------------------------------
+ * Setup wizard
+ * ----------------------------------------------------------------*/
+body.grloc-setup-wizard {
+    margin: 0;
+    padding: 0;
+    background: #f0f0f1;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-size: 14px;
+    color: #1d2327;
+}
+
+.grloc-wizard-wrapper {
+    max-width: 740px;
+    margin: 40px auto;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.grloc-wizard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background: var(--wp-admin-theme-color, #2271b1);
+    color: #fff;
+}
+
+.grloc-wizard-header h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.grloc-wizard-skip {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.grloc-wizard-skip:hover {
+    color: #fff;
+}
+
+/* Step indicators */
+.grloc-wizard-steps {
+    display: flex;
+    border-bottom: 1px solid #c3c4c7;
+    background: #f6f7f7;
+    overflow-x: auto;
+}
+
+.grloc-wizard-step {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 12px 8px;
+    font-size: 13px;
+    color: #646970;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+}
+
+.grloc-wizard-step.active {
+    color: var(--wp-admin-theme-color, #2271b1);
+    border-bottom-color: var(--wp-admin-theme-color, #2271b1);
+    font-weight: 600;
+}
+
+.grloc-wizard-step.completed {
+    color: #155724;
+}
+
+.grloc-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #c3c4c7;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.grloc-wizard-step.active .grloc-step-number {
+    background: var(--wp-admin-theme-color, #2271b1);
+}
+
+.grloc-wizard-step.completed .grloc-step-number {
+    background: #155724;
+}
+
+/* Wizard content */
+.grloc-wizard-content {
+    padding: 24px;
+}
+
+.grloc-wizard-panel h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.grloc-wizard-panel > p {
+    margin: 0 0 20px;
+    color: #646970;
+}
+
+.grloc-wizard-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f1;
+}
+
+/* Card select (step 1) */
+.grloc-card-select {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.grloc-card-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 16px;
+    border: 2px solid #c3c4c7;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.grloc-card-option:hover {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.grloc-card-option.selected {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+    background: rgba(34, 113, 177, 0.04);
+}
+
+.grloc-card-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.grloc-card-option .dashicons {
+    font-size: 36px;
+    width: 36px;
+    height: 36px;
+    margin-bottom: 10px;
+    color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.grloc-card-option strong {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.grloc-card-option p {
+    margin: 0;
+    font-size: 13px;
+    color: #646970;
+}
+
+/* Legal pages table */
+.grloc-legal-pages-table {
+    margin-bottom: 12px;
+}
+
+.grloc-legal-pages-table .grloc-page-select {
+    min-width: 250px;
+}
+
+/* Status dots */
+.grloc-status-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+
+.grloc-dot-ok {
+    background: #00a32a;
+}
+
+.grloc-dot-warning {
+    background: #dba617;
+}
+
+.grloc-dot-error {
+    background: #d63638;
+}
+
+/* Sortable checkboxes */
+.grloc-checkbox-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.grloc-sortable-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 10px;
+    background: #f6f7f7;
+    border: 1px solid #c3c4c7;
+    border-radius: 3px;
+    cursor: grab;
+    user-select: none;
+}
+
+.grloc-sortable-checkbox:active {
+    cursor: grabbing;
+}
+
+.grloc-drag-handle {
+    color: #a0a5aa;
+    font-size: 16px !important;
+}
+
+.grloc-sortable-checkbox.dragging {
+    opacity: 0.5;
+    border-style: dashed;
+}
+
+.grloc-sortable-checkbox.drag-over {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+    background: rgba(34, 113, 177, 0.04);
+}
+
+/* Completion screen */
+.grloc-wizard-complete {
+    text-align: center;
+}
+
+.grloc-completion-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #d4edda;
+    color: #155724;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.grloc-compliance-score {
+    margin: 24px 0;
+}
+
+.grloc-score-circle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid var(--wp-admin-theme-color, #2271b1);
+}
+
+.grloc-score-value {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.grloc-score-label {
+    font-size: 11px;
+    color: #646970;
+    margin-top: 4px;
+}
+
+.grloc-wizard-complete .grloc-wizard-actions {
+    justify-content: center;
+}
+
+/* ------------------------------------------------------------------
+ * Variation compliance fields
+ * ----------------------------------------------------------------*/
+.grloc-variation-fields {
+    border-top: 1px solid #f0f0f1;
+    margin-top: 12px;
+    padding-top: 12px;
+}
+
+.grloc-variation-fields h4 {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #646970;
+}
+
+/* ------------------------------------------------------------------
+ * Responsive
+ * ----------------------------------------------------------------*/
+@media (max-width: 782px) {
+    .grloc-card-select {
+        grid-template-columns: 1fr;
+    }
+
+    .grloc-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grloc-wizard-wrapper {
+        margin: 20px 10px;
+    }
+}
